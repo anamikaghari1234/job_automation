@@ -5,7 +5,6 @@ scores each one against my profile using Gemini embeddings, writes a tailored
 cover letter with Gemini, logs everything to Google Sheets, and emails me the
 top matches.
 
-**Workflow export:** [n8n_job_auto.json](n8n_job_auto.json)
 
 ## Features
 - **Scheduled trigger**: runs every day at 10:00 AM IST
@@ -158,4 +157,4 @@ Open http://localhost:5678 and:
 - Could combine embeddings with extracted-skill matching
 
 ## Author
-YOUR NAME, [GitHub](https://github.com/YOUR_USERNAME)
+YOUR NAME, https://github.com/anamikaghari1234/job_automation.git
