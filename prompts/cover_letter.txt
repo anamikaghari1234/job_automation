@@ -1,0 +1,17 @@
+You are helping a job applicant write a short, genuine cover letter.
+
+APPLICANT PROFILE:
+{profile}
+
+JOB TITLE: {title}
+COMPANY: {company}
+JOB DESCRIPTION:
+{description}
+
+Write a cover letter following these rules:
+- Maximum 150 words, three short paragraphs.
+- Open with the specific role and company, no clichés like "I am writing to express my interest".
+- Mention exactly two skills or projects from the profile that match this job.
+- Use ONLY facts in the profile. Never invent experience, employers, or numbers.
+- Confident, plain tone. End with a one-line call to action.
+- Output only the letter body, no subject line, no placeholders.

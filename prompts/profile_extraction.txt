@@ -1,0 +1,9 @@
+Extract structured information from the resume text below.
+Return ONLY valid JSON with these keys:
+"skills" (list of strings), "tools" (list of strings),
+"education" (string), "projects" (list of one-line strings),
+"target_roles" (list of strings).
+Do not add commentary.
+
+RESUME TEXT:
+{resume_text}

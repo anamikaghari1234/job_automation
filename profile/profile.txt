@@ -1,0 +1,5 @@
+I am a data science student skilled in Python, SQL, Tableau, pandas and
+scikit-learn. Projects: supply chain delivery EDA and Tableau dashboard,
+Zomato restaurant clustering with K-Means and hierarchical clustering,
+spatio-temporal crime type prediction. I am looking for data analyst or
+data science internships in Bengaluru.
